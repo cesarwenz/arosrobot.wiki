@@ -6,4 +6,6 @@ To simulate the robot you must first launch the Gazebo environment. To do this y
 
 `roslaunch arosrobot_gazebo clearpath_world.launch`
 
-2. 
+2. Empty world
+
+`roslaunch arosrobot_gazebo empty_world.launch`
