@@ -3,5 +3,7 @@ The simulation of the AROSrobot allows you to prototype and test developing algo
 # Robot Simulation
 To simulate the robot you must first launch the Gazebo environment. To do this you may choose one of the three world available:
 1. Clearpath's map
+
 `roslaunch arosrobot_gazebo clearpath_world.launch`
+
 2. 
