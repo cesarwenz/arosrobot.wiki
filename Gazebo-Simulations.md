@@ -21,9 +21,9 @@ In the repository, there are three methodologies to choose from.
 
 1. SLAM-based localization
 
+
 2. GPS-based localization
 
-3. dead-reckoning localization
 
 Typically, SLAM-based localization is used in indoor environments as the SLAM may refer to more static structures such as walls, desks, etc. However, for outdoor localization, it is best to use GPS. Since the outdoors has limited static structures, the SLAM does not work as well. Instead, we rely on the GPS readings to update the global portion of the EKF. Note that the GPS is already a high-resolution RTK-GPS that provides estimates of +/- 10cm. Therefore, the EKF covariances are set to rely more on the GPS readings for updates. 
 
