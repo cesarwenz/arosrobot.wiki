@@ -25,7 +25,10 @@ This method of localization first requires the mapping of the map and then the g
 
 `roslaunch arosrobot_navigation slam_navigation.launch`
 
-The launch file contains three different launch files namely the local localization (local_localization.launch in arosrobot_control), the SLAM navigation (gmapping.launch), and move base navigation (move_base.launch). The local localization provides the dead reckoning location of the robot using solely the encoders and IMU of the robot. This is set such that the SLAM package can use this local localization to later build the map and simultaneously localize its global position as well. The move base package provides the autonomous navigation execution of the robot by providing an embedded global planner that defines the path and a local planner that executes the path. 
+The launch file contains three different launch files namely the local localization (local_localization.launch in arosrobot_control), the SLAM navigation (gmapping.launch), and move base navigation (move_base.launch). The local localization provides the dead reckoning location of the robot using solely the encoders and IMU of the robot. This is set such that the SLAM package can use this local localization to later build the map and simultaneously localize its global position as well. The move base package provides the autonomous navigation execution of the robot by providing an embedded global planner that defines the path and a local planner that executes the path. You can observe the map, path, and the location of the robot with respect to the map using rviz.
+
+`roslaunch arosrobot_rviz slam_rviz.launch`
+
 
 2. GPS-based localization
 
