@@ -1,0 +1,1 @@
+-MAKE SURE TO TURN OFF LiDAR if not in use
