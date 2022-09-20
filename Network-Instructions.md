@@ -4,7 +4,7 @@
 192.168.1.102 - Base GPS UI
 192.168.1.201 - LiDARs UI
 
-# Adding static IP address
+# Adding Static IP Address
 Make sure to add static IP address to network with you MAC address
 
 # Remote Access
